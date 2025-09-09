@@ -1,0 +1,87 @@
+@font-face {
+  font-family: 'altone';
+  src: url('/src/fonts/Altone Trial-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background: url(/src/images/banner.jpg);
+    background-size: cover;
+    height: 100vh;
+  font-family: 'altone', sans-serif;
+}
+
+.nav_container {
+  background-color: rgb(116, 24, 24);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  display: block;
+  padding: 14px 20px;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background: #555;
+  color: aqua;
+}
+
+
+nav ul li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #444;
+  min-width: 180px;
+  flex-direction: column;
+  z-index: 1000;
+}
+
+nav ul li:hover > ul {
+  display: block;
+}
+
+nav ul li ul li a {
+  padding: 12px 15px;
+  color: #fff;
+}
+
+nav ul li ul li a:hover {
+  background: #666;
+  color: #ffcc00;
+}
+
+
+nav ul li ul li ul {
+  top: 0;
+  left: 100%;
+  background: #555;
+}
+
+nav ul li ul li:hover > ul {
+  display: block;
+}
+.banner{
+
+display: flex;
+
+}
